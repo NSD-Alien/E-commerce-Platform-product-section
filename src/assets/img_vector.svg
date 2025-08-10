@@ -1,0 +1,24 @@
+<svg width="8" height="10" viewBox="0 0 8 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dd_1_2788)">
+<path d="M1.43051e-06 8.50765L1.43051e-06 1.49235C-0.00039959 1.21539 0.077641 0.943984 0.22509 0.70954C0.372539 0.475096 0.583368 0.287202 0.833172 0.167607C1.12957 0.0276073 1.45933 -0.0263148 1.78488 0.0119851C2.11043 0.050285 2.41867 0.179267 2.67448 0.384232L6.92365 3.89188C7.08248 4.02954 7.20986 4.19972 7.29716 4.39091C7.38446 4.5821 7.42964 4.78982 7.42964 5C7.42964 5.21018 7.38446 5.4179 7.29716 5.60909C7.20986 5.80028 7.08248 5.97046 6.92365 6.10812L2.67448 9.61577C2.41867 9.82073 2.11043 9.94971 1.78488 9.98802C1.45933 10.0263 1.12957 9.97239 0.833172 9.83239C0.583368 9.7128 0.372539 9.5249 0.22509 9.29046C0.077641 9.05601 -0.00039959 8.78461 1.43051e-06 8.50765Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_dd_1_2788" x="-11" y="-7" width="29.4297" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2788"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3" operator="dilate" in="SourceAlpha" result="effect2_dropShadow_1_2788"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_1_2788" result="effect2_dropShadow_1_2788"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_1_2788" result="shape"/>
+</filter>
+</defs>
+</svg>

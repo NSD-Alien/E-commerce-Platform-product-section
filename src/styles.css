@@ -1,0 +1,802 @@
+/* Import Google Fonts and Tailwind CSS */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/nexa");
+@import url("https://fonts.cdnfonts.com/css/mona-sans");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&family=Jost:wght@400;500;600&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css");
+/* Vanity display font */
+@import url("https://fonts.cdnfonts.com/css/vanity");
+/* Graphie font */
+@import url("https://fonts.googleapis.com/css2?family=Graphie:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+/* ===========================================
+   1. CSS RESET & BASE STYLES
+   =========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: rgb(31, 19, 44);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: rgb(31, 19, 44);
+  min-height: 100vh;
+  color: white;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===========================================
+   2. FONT UTILITY CLASSES
+   =========================================== */
+/* Utility: Vanity font family */
+.font-vanity,
+.font-Vanity {
+  font-family: "Vanity", "Vanity Light", "Vanity Medium", "Vanity Classic",
+    "Vanity Bold", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+/* Utility: Poppins */
+.font-poppins {
+  font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", sans-serif;
+}
+
+/* Utility: Nexa (Regular/Bold variants available in the CDN) */
+.font-nexa {
+  font-family: "Nexa", "Nexa Bold", "Nexa Light", sans-serif;
+}
+
+/* Utility: Mona Sans */
+.font-mona-sans {
+  font-family: "Mona-Sans", "Mona Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Utility: Work Sans */
+.font-work-sans {
+  font-family: "Work Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Utility: Jost */
+.font-jost {
+  font-family: "Jost", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Utility: Graphie */
+.font-graphie {
+  font-family: "Graphie", sans-serif;
+}
+
+/* ===========================================
+   3. LAYOUT BACKGROUNDS
+   =========================================== */
+.products-section {
+  background: rgb(31, 19, 44);
+}
+
+.product-grid {
+  background: rgb(31, 19, 44);
+}
+
+.filter-sidebar {
+  background: rgb(45, 28, 64);
+  border-right: 2px solid rgb(102, 51, 153);
+}
+
+/* ===========================================
+   4. PRODUCT CARD STYLES
+   =========================================== */
+.product-card {
+  background: rgb(31, 19, 44);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.product-image-container {
+  background: linear-gradient(135deg, #fce7f3 0%, #fdf2f8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.product-hover-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover .product-hover-overlay {
+  opacity: 1;
+}
+
+.hover-button {
+  transition: all 0.3s ease;
+  transform: scale(0.9);
+}
+
+.product-card:hover .hover-button {
+  transform: scale(1);
+}
+
+/* Product card backgrounds - colorful variants */
+.product-bg-pink {
+  background: linear-gradient(135deg, #f472b6, #ec4899);
+}
+
+.product-bg-purple {
+  background: linear-gradient(135deg, #a855f7, #8b5cf6);
+}
+
+.product-bg-orange {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+}
+
+.product-bg-teal {
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+}
+
+.product-bg-blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.product-bg-green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.product-bg-indigo {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.product-bg-yellow {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* ===========================================
+   5. FILTER SECTION STYLES
+   =========================================== */
+.filter-section {
+  background: rgb(45, 28, 64);
+  border-right: 2px solid rgb(102, 51, 153);
+  overflow: hidden;
+}
+
+.filter-section .filter-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.filter-section .category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.filter-section .category-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.filter-section .category-count {
+  background: #374151;
+  color: white;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.filter-section .filter-option {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.filter-section .filter-option:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.filter-section .checkbox {
+  width: 16px;
+  height: 16px;
+  margin-right: 12px;
+  border: 1px solid white;
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.filter-section .checkbox:checked {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+}
+
+/* Price range container */
+.price-range-container {
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.price-range-container .slider-custom {
+  position: relative;
+  z-index: 2;
+}
+
+/* Custom slider styles */
+.slider-custom {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+.slider-custom::-webkit-slider-track {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.slider-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a855f7, #8b5cf6);
+  cursor: pointer;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #a855f7, 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.slider-custom::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px #a855f7, 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.slider-custom::-moz-range-track {
+  height: 8px;
+  border-radius: 4px;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.slider-custom::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a855f7, #8b5cf6);
+  cursor: pointer;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #a855f7, 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.slider-custom::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px #a855f7, 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Dual range slider specific styles */
+.price-range-container .slider-custom:first-of-type {
+  z-index: 3;
+}
+
+.price-range-container .slider-custom:last-of-type {
+  z-index: 4;
+}
+
+/* Enhanced price range display */
+.price-range-display {
+  background: linear-gradient(
+    135deg,
+    rgba(139, 92, 246, 0.1),
+    rgba(168, 85, 247, 0.1)
+  );
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Dual thumb range slider styles */
+.dual-range-slider {
+  position: relative;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.dual-range-slider input[type="range"] {
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: transparent;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+  outline: none;
+}
+
+.dual-range-slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #8b5cf6;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.dual-range-slider input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dual-range-slider input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #8b5cf6;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.dual-range-slider input[type="range"]::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Range track styling */
+.range-track {
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: rgba(139, 92, 246, 0.2);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.range-fill {
+  position: absolute;
+  height: 8px;
+  background: linear-gradient(90deg, #8b5cf6, #a855f7);
+  border-radius: 4px;
+  pointer-events: none;
+  transition: all 0.1s ease;
+}
+
+/* ===========================================
+   6. MODAL STYLES
+   =========================================== */
+.product-modal {
+  background: rgb(45, 28, 64);
+}
+
+.product-modal-image-section {
+  background: linear-gradient(135deg, #fce7f3 0%, #fdf2f8 100%);
+}
+
+.modal-navigation-arrow {
+  background: rgba(255, 255, 255, 0.8);
+  transition: all 0.2s ease;
+}
+
+.modal-navigation-arrow:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.modal-carousel-dot {
+  transition: all 0.2s ease;
+}
+
+.modal-carousel-dot.active {
+  background: white;
+}
+
+.modal-carousel-dot.inactive {
+  background: #f9a8d4;
+}
+
+/* Badge Styles */
+.badge-discount {
+  background: linear-gradient(135deg, #ec4899, #be185d);
+}
+
+.badge-stock {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+/* Button Styles */
+.btn-add-cart {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  transition: all 0.3s ease;
+}
+
+.btn-add-cart:hover {
+  background: linear-gradient(135deg, #ea580c, #c2410c);
+  transform: translateY(-1px);
+}
+
+.btn-buy-now {
+  background: white;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+  transition: all 0.3s ease;
+}
+
+.btn-buy-now:hover {
+  background: #f9fafb;
+  transform: translateY(-1px);
+}
+
+/* ===========================================
+   7. FORM ELEMENTS & SLIDERS
+   =========================================== */
+/* Price range slider styling */
+.price-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #6b7280;
+  outline: none;
+}
+
+.price-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #8b5cf6;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 0 0 2px #8b5cf6;
+}
+
+.price-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #8b5cf6;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 0 0 2px #8b5cf6;
+}
+
+/* General slider styles */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #a855f7;
+  cursor: pointer;
+  box-shadow: 0 0 2px 0 #555;
+}
+
+.slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #a855f7;
+  cursor: pointer;
+  border: none;
+}
+
+/* ===========================================
+   8. SCROLLBAR CUSTOMIZATION
+   =========================================== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+/* ===========================================
+   9. UTILITY CLASSES
+   =========================================== */
+/* Line clamping */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Glass morphism effects */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Search input styling */
+.search-input {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.1);
+}
+
+/* ===========================================
+   10. ANIMATIONS & KEYFRAMES
+   =========================================== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+/* Animation classes */
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.modal-enter {
+  animation: modalEnter 0.3s ease-out;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Tailwind animation classes */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-slide-down {
+  animation: slideDown 0.3s ease-out;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ===========================================
+   11. RESPONSIVE DESIGN
+   =========================================== */
+@media (max-width: 768px) {
+  .product-bg-pink,
+  .product-bg-purple,
+  .product-bg-orange,
+  .product-bg-teal,
+  .product-bg-blue,
+  .product-bg-green,
+  .product-bg-indigo,
+  .product-bg-yellow {
+    background: linear-gradient(135deg, #a855f7, #8b5cf6);
+  }
+
+  .slider-custom::-webkit-slider-thumb {
+    width: 24px;
+    height: 24px;
+  }
+
+  .slider-custom::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ===========================================
+   12. ENHANCED INTERACTIONS
+   =========================================== */
+/* Hover effects for interactive elements */
+.interactive-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.interactive-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+/* Focus states for accessibility */
+.focus-ring:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: #a855f7;
+  ring-offset: 2px;
+}
+
+/* Loading states */
+.loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.loading::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+/* ===========================================
+   13. PERFORMANCE OPTIMIZATIONS
+   =========================================== */
+/* Hardware acceleration for animations */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
